@@ -1,0 +1,260 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1773955005672,362,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,35259,3581,5,5,null,0,5899,1
+1773955005674,105,S01_T01_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,12053,734,5,5,http://wp/,105,0,1
+1773955006791,95,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-5,text,true,,11169,899,5,5,http://wp/tables,95,0,0
+1773955009632,107,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-5,text,true,,11256,926,5,5,http://wp/products/living-room-table1,107,0,0
+1773955011877,55,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-5,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,55,0,0
+1773955011934,82,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-5,,true,,11802,893,5,5,null,0,0,0
+1773955011934,82,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,11802,893,5,5,http://wp/,81,0,0
+1773955005281,273,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,35421,3581,5,5,null,0,8514,1
+1773955005283,87,S01_T01_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,12053,734,3,3,http://wp/,87,0,1
+1773955009314,78,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-3,text,true,,11169,899,5,5,http://wp/tables,77,0,0
+1773955012085,74,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-3,text,true,,11418,926,5,5,http://wp/products/living-room-table8,73,0,0
+1773955014033,34,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-3,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,34,0,0
+1773955014068,79,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,11802,893,5,5,null,0,2,0
+1773955014069,79,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,11802,893,5,5,http://wp/,79,0,0
+1773955005085,363,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,35477,3581,5,5,null,0,9815,1
+1773955005087,127,S01_T01_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,12053,734,2,2,http://wp/,126,0,1
+1773955009849,75,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-2,text,true,,11169,899,5,5,http://wp/tables,74,0,0
+1773955013864,103,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11474,926,5,5,http://wp/products/living-room-table4,103,0,0
+1773955015204,58,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,58,0,0
+1773955005476,308,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,35374,3572,5,5,null,0,9763,1
+1773955005477,106,S01_T01_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,12053,734,4,4,http://wp/,106,0,1
+1773955009693,71,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-4,text,true,,11169,899,5,5,http://wp/tables,71,0,0
+1773955012143,73,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-4,text,true,,11371,922,5,5,http://wp/products/kitchen-table1,72,0,0
+1773955015489,58,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-4,text,true,,781,1017,5,5,http://wp/wp-admin/admin-ajax.php,58,0,0
+1773955004918,374,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,35323,3581,5,5,null,0,10820,31
+1773955005053,161,S01_T01_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,12053,734,2,2,http://wp/,160,0,31
+1773955009140,77,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-1,text,true,,11169,899,5,5,http://wp/tables,76,0,0
+1773955012955,81,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-1,text,true,,11320,926,5,5,http://wp/products/living-room-table7,80,0,0
+1773955016056,55,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-1,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,55,0,0
+1773955016112,90,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,11802,893,5,5,null,0,2,0
+1773955016113,90,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,11802,893,5,5,http://wp/,90,0,0
+1773955012019,376,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,35420,3581,5,5,null,0,9326,0
+1773955012019,108,S01_T01_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,12052,734,5,5,http://wp/,107,0,0
+1773955014747,75,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-5,text,true,,11169,899,5,5,http://wp/tables,74,0,0
+1773955017590,147,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-5,text,true,,11418,926,5,5,http://wp/products/living-room-table8,147,0,0
+1773955021675,46,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-5,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,46,0,0
+1773955015548,302,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-4,,true,,22735,2838,5,5,null,0,6975,0
+1773955017628,138,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-4,text,true,,10569,899,5,5,http://wp/chairs,138,0,0
+1773955021230,123,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-4,text,true,,11385,922,5,5,http://wp/products/ancient-chair4,123,0,0
+1773955022784,41,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-4,text,true,,781,1017,5,5,http://wp/wp-admin/admin-ajax.php,41,0,0
+1773955022826,106,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,11802,893,5,5,null,0,1,0
+1773955022827,106,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,11802,893,5,5,http://wp/,106,0,0
+1773955014149,348,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,35411,3581,5,5,null,0,8467,0
+1773955014150,101,S01_T01_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,12052,734,5,5,http://wp/,101,0,0
+1773955017085,78,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-3,text,true,,11169,899,5,5,http://wp/tables,78,0,0
+1773955021601,110,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-3,text,true,,11409,926,5,5,http://wp/products/living-room-table6,109,0,0
+1773955022905,59,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-3,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,59,0,0
+1773955022965,106,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,11802,893,5,5,null,0,2,0
+1773955022966,106,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,11802,893,5,5,http://wp/,106,0,0
+1773955015263,186,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-2,,true,,22692,2838,5,5,null,0,8975,0
+1773955016648,75,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-2,text,true,,10569,899,5,5,http://wp/chairs,74,0,0
+1773955020500,75,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11342,922,5,5,http://wp/products/ancient-chair5,75,0,0
+1773955024387,36,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1017,5,5,http://wp/wp-admin/admin-ajax.php,36,0,0
+1773955024424,85,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,11802,893,5,5,null,0,1,0
+1773955024424,85,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,11802,893,5,5,http://wp/,85,0,0
+1773955016204,372,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,35266,3573,5,5,null,0,8868,0
+1773955016205,94,S01_T01_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,12052,734,5,5,http://wp/,94,0,0
+1773955018679,80,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-1,text,true,,11169,899,5,5,http://wp/tables,80,0,0
+1773955021452,141,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-1,text,true,,11264,922,5,5,http://wp/products/kitchen-table4,140,0,0
+1773955025387,57,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-1,text,true,,781,1018,5,5,http://wp/wp-admin/admin-ajax.php,57,0,0
+1773955021722,199,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-5,,true,,22876,2836,5,5,null,0,8020,0
+1773955024303,92,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-5,text,true,,10569,899,5,5,http://wp/chairs,92,0,0
+1773955027009,76,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-5,text,true,,11526,921,5,5,http://wp/products/modern-chair2,76,0,0
+1773955029908,31,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-5,text,true,,781,1016,5,5,http://wp/wp-admin/admin-ajax.php,31,0,0
+1773955029940,81,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-5,,true,,11802,893,5,5,null,0,8,0
+1773955029948,81,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,11802,893,5,5,http://wp/,80,0,0
+1773955023073,295,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,35385,3573,5,5,null,0,7977,0
+1773955023074,100,S01_T01_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,12052,734,5,5,http://wp/,100,0,0
+1773955026560,90,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-3,text,true,,11169,899,5,5,http://wp/tables,90,0,0
+1773955028724,70,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-3,text,true,,11383,922,5,5,http://wp/products/kitchen-table8,70,0,0
+1773955031309,35,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-3,text,true,,781,1018,5,5,http://wp/wp-admin/admin-ajax.php,35,0,0
+1773955022934,331,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,35408,3572,5,5,null,0,9696,0
+1773955022936,107,S01_T01_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,12052,734,5,5,http://wp/,106,0,0
+1773955024998,89,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-4,text,true,,11169,899,5,5,http://wp/tables,89,0,0
+1773955030077,84,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-4,text,true,,11406,922,5,5,http://wp/products/kitchen-table2,83,0,0
+1773955032908,51,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-4,text,true,,781,1017,5,5,http://wp/wp-admin/admin-ajax.php,51,0,0
+1773955032960,85,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,11802,893,5,5,null,0,1,0
+1773955032961,85,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,11802,893,5,5,http://wp/,85,0,0
+1773955025445,208,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,22827,2836,5,5,null,0,8909,0
+1773955029378,79,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-1,text,true,,10569,899,5,5,http://wp/chairs,79,0,0
+1773955031571,73,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-1,text,true,,11477,921,5,5,http://wp/products/modern-chair1,72,0,0
+1773955034507,56,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-1,text,true,,781,1016,5,5,http://wp/wp-admin/admin-ajax.php,56,0,0
+1773955034563,77,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,11802,893,5,5,null,0,2,0
+1773955034564,77,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,11802,893,5,5,http://wp/,77,0,0
+1773955024510,211,04_Checkout,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-2,,true,,37788,6729,5,5,null,0,14536,2
+1773955025874,64,S01_T06_OPEN_CART,200,OK,Thread Group 1-2,text,true,,9685,920,5,5,http://wp/cart,63,0,0
+1773955028374,80,S01_T07_PLACE_AN_ORDER,200,OK,Thread Group 1-2,text,true,,13954,1199,5,5,http://wp/checkout,80,0,0
+1773955039189,67,S01_T08_SUBMIT_ORDER,200,OK,Thread Group 1-2,text,true,,14149,4610,5,5,http://wp/checkout,67,0,2
+1773955031344,192,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-3,,true,,22810,2838,5,5,null,0,7802,0
+1773955032435,73,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-3,text,true,,10569,899,5,5,http://wp/chairs,72,0,0
+1773955035854,72,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-3,text,true,,11460,922,5,5,http://wp/products/ancient-chair2,72,0,0
+1773955039291,47,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-3,text,true,,781,1017,5,5,http://wp/wp-admin/admin-ajax.php,47,0,0
+1773955039338,138,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,11802,893,5,5,null,0,1,0
+1773955039339,138,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,11802,893,5,5,http://wp/,137,0,0
+1773955034643,360,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,35331,3581,5,5,null,0,9488,0
+1773955034644,87,S01_T01_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,12052,734,5,5,http://wp/,87,0,0
+1773955037036,130,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-1,text,true,,11169,899,5,5,http://wp/tables,129,0,0
+1773955040768,101,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-1,text,true,,11329,926,5,5,http://wp/products/living-room-table2,100,0,0
+1773955044447,42,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-1,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,42,0,0
+1773955044490,108,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,11802,893,5,5,null,0,2,0
+1773955044491,108,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,11802,893,5,5,http://wp/,108,0,0
+1773955030029,296,04_Checkout,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-5,,true,,33110,7839,5,5,null,0,14320,3
+1773955032803,55,S01_T06_OPEN_CART,200,OK,Thread Group 1-5,text,true,,9687,919,5,5,http://wp/cart,54,0,0
+1773955034007,61,S01_T07_PLACE_AN_ORDER,200,OK,Thread Group 1-5,text,true,,13956,1199,5,5,http://wp/checkout,61,0,0
+1773955044465,180,S01_T08_SUBMIT_ORDER,200,OK,Thread Group 1-5,text,true,,9467,5721,5,5,http://wp/thank-you,120,0,3
+1773955044465,120,S01_T08_SUBMIT_ORDER-0,302,Found,Thread Group 1-5,text,true,,481,4682,5,5,http://wp/checkout,120,0,3
+1773955044587,58,S01_T08_SUBMIT_ORDER-1,200,OK,Thread Group 1-5,text,true,,8986,1039,5,5,http://wp/thank-you,58,0,0
+1773955039478,386,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,35414,3581,5,5,null,0,5742,0
+1773955039478,87,S01_T01_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,12052,734,5,5,http://wp/,87,0,0
+1773955041409,140,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-3,text,true,,11169,899,5,5,http://wp/tables,139,0,0
+1773955043566,99,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-3,text,true,,11412,926,5,5,http://wp/products/living-room-table1,99,0,0
+1773955045546,60,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-3,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,60,0,0
+1773955045607,149,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,11802,893,5,5,null,0,0,0
+1773955045607,149,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,11802,893,5,5,http://wp/,149,0,0
+1773955039257,373,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,35384,3572,5,5,null,0,8404,0
+1773955039258,110,S01_T01_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,12052,734,5,5,http://wp/,110,0,0
+1773955042787,87,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-2,text,true,,11169,899,5,5,http://wp/tables,86,0,0
+1773955046763,123,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11382,922,5,5,http://wp/products/kitchen-table1,123,0,0
+1773955047981,53,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1017,5,5,http://wp/wp-admin/admin-ajax.php,53,0,0
+1773955033047,339,04_Checkout,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-4,,true,,32977,7613,5,5,null,0,15623,2
+1773955036952,71,S01_T06_OPEN_CART,200,OK,Thread Group 1-4,text,true,,9618,920,5,5,http://wp/cart,70,0,0
+1773955038082,77,S01_T07_PLACE_AN_ORDER,200,OK,Thread Group 1-4,text,true,,13892,1145,5,5,http://wp/checkout,77,0,0
+1773955048818,191,S01_T08_SUBMIT_ORDER,200,OK,Thread Group 1-4,text,true,,9467,5548,5,5,http://wp/thank-you,134,0,2
+1773955048818,134,S01_T08_SUBMIT_ORDER-0,302,Found,Thread Group 1-4,text,true,,481,4509,5,5,http://wp/checkout,134,0,2
+1773955048953,56,S01_T08_SUBMIT_ORDER-1,200,OK,Thread Group 1-4,text,true,,8986,1039,5,5,http://wp/thank-you,56,0,0
+1773955045757,421,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-3,,true,,35274,3581,5,5,null,0,8764,0
+1773955045758,149,S01_T01_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,12052,734,5,5,http://wp/,149,0,0
+1773955048601,121,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-3,text,true,,11169,899,5,5,http://wp/tables,121,0,0
+1773955052400,103,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-3,text,true,,11272,926,5,5,http://wp/products/living-room-table7,102,0,0
+1773955054894,48,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-3,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,47,0,0
+1773955049010,370,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,35412,3572,5,5,null,0,5850,0
+1773955049011,127,S01_T01_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,12052,734,5,5,http://wp/,126,0,0
+1773955050143,109,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-4,text,true,,11169,899,5,5,http://wp/tables,108,0,0
+1773955053330,94,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-4,text,true,,11410,922,5,5,http://wp/products/kitchen-table2,93,0,0
+1773955055190,40,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-4,text,true,,781,1017,5,5,http://wp/wp-admin/admin-ajax.php,39,0,0
+1773955055230,79,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,11802,893,5,5,null,0,1,0
+1773955055231,79,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,11802,893,5,5,http://wp/,79,0,0
+1773955044600,372,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,35399,3556,5,5,null,0,10362,0
+1773955044601,106,S01_T01_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,12052,734,5,5,http://wp/,106,0,0
+1773955047924,140,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-1,text,true,,11169,899,5,5,http://wp/tables,139,0,0
+1773955052668,83,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-1,text,true,,11397,914,5,5,http://wp/products/table1,82,0,0
+1773955055291,43,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-1,text,true,,781,1009,5,5,http://wp/wp-admin/admin-ajax.php,42,0,0
+1773955044646,420,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,35387,3581,5,5,null,0,11045,0
+1773955044647,111,S01_T01_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,12052,734,5,5,http://wp/,111,0,0
+1773955049683,173,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-5,text,true,,11169,899,5,5,http://wp/tables,172,0,0
+1773955052155,97,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-5,text,true,,11385,926,5,5,http://wp/products/living-room-table5,96,0,0
+1773955056072,39,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-5,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,39,0,0
+1773955056112,88,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-5,,true,,11802,893,5,5,null,0,0,0
+1773955056112,88,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,11802,893,5,5,http://wp/,88,0,0
+1773955048035,239,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-2,,true,,22819,2836,5,5,null,0,11970,0
+1773955051480,116,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-2,text,true,,10569,899,5,5,http://wp/chairs,115,0,0
+1773955056521,71,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11469,921,5,5,http://wp/products/modern-chair8,70,0,0
+1773955060192,52,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1016,5,5,http://wp/wp-admin/admin-ajax.php,52,0,0
+1773955060245,75,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,11802,893,5,5,null,0,0,0
+1773955060245,75,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,11802,893,5,5,http://wp/,75,0,0
+1773955054942,191,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-3,,true,,22721,2836,5,5,null,0,5315,0
+1773955056115,78,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-3,text,true,,10569,899,5,5,http://wp/chairs,78,0,0
+1773955058954,67,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-3,text,true,,11371,921,5,5,http://wp/products/modern-chair3,66,0,0
+1773955060402,46,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-3,text,true,,781,1016,5,5,http://wp/wp-admin/admin-ajax.php,46,0,0
+1773955060448,75,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-3,,true,,11802,893,5,5,null,0,1,0
+1773955060448,75,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-3,text,true,,11802,893,5,5,http://wp/,75,0,0
+1773955055334,181,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,22883,2836,5,5,null,0,6419,0
+1773955058118,76,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-1,text,true,,10569,899,5,5,http://wp/chairs,76,0,0
+1773955060335,71,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-1,text,true,,11533,921,5,5,http://wp/products/modern-chair4,70,0,0
+1773955061900,34,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-1,text,true,,781,1016,5,5,http://wp/wp-admin/admin-ajax.php,34,0,0
+1773955061934,81,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,11802,893,5,5,null,0,1,0
+1773955061935,81,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,11802,893,5,5,http://wp/,80,0,0
+1773955056200,331,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,35337,3581,5,5,null,0,8116,0
+1773955056201,96,S01_T01_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,12052,734,5,5,http://wp/,96,0,0
+1773955058652,67,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-5,text,true,,11169,899,5,5,http://wp/tables,67,0,0
+1773955063261,109,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-5,text,true,,11335,926,5,5,http://wp/products/living-room-table4,109,0,0
+1773955064587,59,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-5,text,true,,781,1022,5,5,http://wp/wp-admin/admin-ajax.php,59,0,0
+1773955064648,78,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-5,,true,,11802,893,5,5,null,0,0,0
+1773955064648,78,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,11802,893,5,5,http://wp/,78,0,0
+1773955055310,342,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,35274,3573,5,5,null,0,10375,0
+1773955055311,142,S01_T01_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,12052,734,5,5,http://wp/,142,0,0
+1773955058573,71,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-4,text,true,,11169,899,5,5,http://wp/tables,70,0,0
+1773955062763,68,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-4,text,true,,11272,922,5,5,http://wp/products/kitchen-table7,68,0,0
+1773955065966,61,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-4,text,true,,781,1018,5,5,http://wp/wp-admin/admin-ajax.php,61,0,0
+1773955062016,315,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,35384,3573,5,5,null,0,8313,2
+1773955062017,106,S01_T01_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,12052,734,5,5,http://wp/,105,0,0
+1773955063990,71,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-1,text,true,,11169,899,5,5,http://wp/tables,71,0,0
+1773955066771,87,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-1,text,true,,11382,922,5,5,http://wp/products/kitchen-table3,86,0,2
+1773955070594,51,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-1,text,true,,781,1018,5,5,http://wp/wp-admin/admin-ajax.php,51,0,0
+1773955066027,175,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-4,,true,,22830,2838,5,5,null,0,8607,0
+1773955070251,69,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-4,text,true,,10569,899,5,5,http://wp/chairs,69,0,0
+1773955072334,70,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-4,text,true,,11480,922,5,5,http://wp/products/ancient-chair4,69,0,0
+1773955074773,36,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-4,text,true,,781,1017,5,5,http://wp/wp-admin/admin-ajax.php,36,0,0
+1773955074809,79,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,11802,893,5,5,null,0,1,0
+1773955074810,79,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,11802,893,5,5,http://wp/,78,0,0
+1773955060321,182,04_Checkout,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-2,,true,,37768,6724,5,5,null,0,15406,10
+1773955064622,57,S01_T06_OPEN_CART,200,OK,Thread Group 1-2,text,true,,9681,919,5,5,http://wp/cart,57,0,0
+1773955065734,57,S01_T07_PLACE_AN_ORDER,200,OK,Thread Group 1-2,text,true,,13947,1197,5,5,http://wp/checkout,56,0,0
+1773955075841,68,S01_T08_SUBMIT_ORDER,200,OK,Thread Group 1-2,text,true,,14140,4608,5,5,http://wp/checkout,67,0,10
+1773955060524,278,04_Checkout,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-3,,true,,33107,7839,5,5,null,0,17231,4
+1773955063985,54,S01_T06_OPEN_CART,200,OK,Thread Group 1-3,text,true,,9684,919,5,5,http://wp/cart,53,0,0
+1773955066957,61,S01_T07_PLACE_AN_ORDER,200,OK,Thread Group 1-3,text,true,,13956,1199,5,5,http://wp/checkout,61,0,2
+1773955077870,163,S01_T08_SUBMIT_ORDER,200,OK,Thread Group 1-3,text,true,,9467,5721,5,5,http://wp/thank-you,109,0,2
+1773955077870,109,S01_T08_SUBMIT_ORDER-0,302,Found,Thread Group 1-3,text,true,,481,4682,5,5,http://wp/checkout,109,0,2
+1773955077979,54,S01_T08_SUBMIT_ORDER-1,200,OK,Thread Group 1-3,text,true,,8986,1039,5,5,http://wp/thank-you,54,0,0
+1773955064727,254,04_Checkout,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-5,,true,,32984,7619,4,4,null,0,15415,1
+1773955068147,70,S01_T06_OPEN_CART,200,OK,Thread Group 1-5,text,true,,9619,924,5,5,http://wp/cart,70,0,0
+1773955069613,55,S01_T07_PLACE_AN_ORDER,200,OK,Thread Group 1-5,text,true,,13898,1146,5,5,http://wp/checkout,55,0,0
+1773955080266,129,S01_T08_SUBMIT_ORDER,200,OK,Thread Group 1-5,text,true,,9467,5549,4,4,http://wp/thank-you,86,0,1
+1773955080266,86,S01_T08_SUBMIT_ORDER-0,302,Found,Thread Group 1-5,text,true,,481,4510,4,4,http://wp/checkout,86,0,1
+1773955080352,43,S01_T08_SUBMIT_ORDER-1,200,OK,Thread Group 1-5,text,true,,8986,1039,4,4,http://wp/thank-you,43,0,0
+1773955070646,183,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-1,,true,,22735,2838,4,4,null,0,10207,0
+1773955074506,71,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-1,text,true,,10569,899,5,5,http://wp/chairs,71,0,0
+1773955077534,71,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-1,text,true,,11385,922,5,5,http://wp/products/ancient-chair5,70,0,0
+1773955080994,41,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-1,text,true,,781,1017,4,4,http://wp/wp-admin/admin-ajax.php,41,0,0
+1773955081035,107,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,11802,893,4,4,null,0,1,0
+1773955081036,107,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-1,text,true,,11802,893,4,4,http://wp/,107,0,0
+1773955074890,319,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-4,,true,,35371,3581,3,3,null,0,8431,0
+1773955074890,102,S01_T01_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,12052,734,5,5,http://wp/,102,0,0
+1773955078615,81,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-4,text,true,,11169,899,4,4,http://wp/tables,81,0,0
+1773955082058,97,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-4,text,true,,11369,926,3,3,http://wp/products/living-room-table3,97,0,0
+1773955083601,39,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-4,text,true,,781,1022,3,3,http://wp/wp-admin/admin-ajax.php,39,0,0
+1773955083641,88,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-4,,true,,11802,893,3,3,null,0,0,0
+1773955083641,88,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-4,text,true,,11802,893,3,3,http://wp/,87,0,0
+1773955075909,324,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,35385,3573,2,2,null,0,9728,0
+1773955075910,98,S01_T01_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,12052,734,5,5,http://wp/,98,0,0
+1773955077964,86,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-2,text,true,,11169,899,4,4,http://wp/tables,86,0,0
+1773955081851,97,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11383,922,3,3,http://wp/products/kitchen-table5,96,0,0
+1773955085918,43,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1018,2,2,http://wp/wp-admin/admin-ajax.php,43,0,0
+1773955080396,300,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-5,,true,,35364,3573,2,2,null,0,7987,0
+1773955080397,76,S01_T01_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,12052,734,4,4,http://wp/,75,0,0
+1773955082461,76,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-5,text,true,,11169,899,3,3,http://wp/tables,76,0,0
+1773955087226,90,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-5,text,true,,11362,922,2,2,http://wp/products/kitchen-table3,90,0,0
+1773955088624,58,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-5,text,true,,781,1018,2,2,http://wp/wp-admin/admin-ajax.php,58,0,0
+1773955088683,89,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-5,,true,,11802,893,2,2,null,0,1,0
+1773955088683,89,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-5,text,true,,11802,893,2,2,http://wp/,89,0,0
+1773955085961,225,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-2,,true,,22817,2836,1,1,null,0,11771,0
+1773955090924,85,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-2,text,true,,10569,899,1,1,http://wp/chairs,85,0,0
+1773955095971,86,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11467,921,1,1,http://wp/products/modern-chair5,86,0,0
+1773955097903,54,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1016,1,1,http://wp/wp-admin/admin-ajax.php,54,0,0
+1773955097957,85,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,11802,893,1,1,null,0,2,0
+1773955097958,85,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,11802,893,1,1,http://wp/,85,0,0
+1773955098044,219,04_Checkout,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-2,,true,,37785,6735,1,1,null,0,16569,2
+1773955101917,84,S01_T06_OPEN_CART,200,OK,Thread Group 1-2,text,true,,9684,919,1,1,http://wp/cart,83,0,0
+1773955104527,67,S01_T07_PLACE_AN_ORDER,200,OK,Thread Group 1-2,text,true,,13953,1203,1,1,http://wp/checkout,67,0,0
+1773955114764,68,S01_T08_SUBMIT_ORDER,200,OK,Thread Group 1-2,text,true,,14148,4613,1,1,http://wp/checkout,68,0,2
+1773955114833,335,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,35364,3581,1,1,null,0,9746,0
+1773955114835,93,S01_T01_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,12052,734,1,1,http://wp/,92,0,0
+1773955119514,84,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-2,text,true,,11169,899,1,1,http://wp/tables,82,0,0
+1773955123491,102,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11362,926,1,1,http://wp/products/living-room-table3,102,0,0
+1773955124858,56,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1022,1,1,http://wp/wp-admin/admin-ajax.php,56,0,0
+1773955124914,224,02_Add_Chairs,200,"Number of samples in transaction : 3, number of failing samples : 0",Thread Group 1-2,,true,,22757,2838,1,1,null,0,7103,0
+1773955126042,92,S01_1_T01_CHAIRS_PAGE,200,OK,Thread Group 1-2,text,true,,10569,899,1,1,http://wp/chairs,92,0,0
+1773955130975,76,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11407,922,1,1,http://wp/products/ancient-chair3,76,0,0
+1773955132185,56,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1017,1,1,http://wp/wp-admin/admin-ajax.php,56,0,0
+1773955132241,82,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,11802,893,1,1,null,0,1,0
+1773955132242,82,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,11802,893,1,1,http://wp/,81,0,0
+1773955132324,342,01_Add_Table,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-2,,true,,35468,3581,1,1,null,0,9253,0
+1773955132325,100,S01_T01_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,12052,734,1,1,http://wp/,100,0,0
+1773955134988,96,S01_T02_TABLES_PAGE,200,OK,Thread Group 1-2,text,true,,11169,899,1,1,http://wp/tables,96,0,0
+1773955139162,94,OPEN_RANDOM_PRODUCT,200,OK,Thread Group 1-2,text,true,,11466,926,1,1,http://wp/products/living-room-table4,94,0,0
+1773955141867,52,ADD_PRODUCT_TO_CART,200,OK,Thread Group 1-2,text,true,,781,1022,1,1,http://wp/wp-admin/admin-ajax.php,52,0,0
+1773955141920,78,03_Redirect_to_Home,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-2,,true,,11802,893,1,1,null,0,0,0
+1773955141920,78,S01_T05_RETURN_HOME_PAGE,200,OK,Thread Group 1-2,text,true,,11802,893,1,1,http://wp/,78,0,0
